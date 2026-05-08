@@ -1,7 +1,7 @@
 import React, {Fragment} from"react";
 function Greeting(props) {
     return (
-        <div style={{backgroundColor: "green",color:"white"}}>
+        <div style={{backgroundColor: " purple",color:"white"}}>
         
          <h1>
           Hello, {props.name} {props.surname}!
