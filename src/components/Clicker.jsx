@@ -5,7 +5,7 @@ function Clicker() {
 
   return(
     <div style= {{backgroundColor: "black"}}>
-  <button onClick={handleClick}>Click me</button>;
+  <button onClick={handleClick}>Inbox</button>;
 
 </div>
 );

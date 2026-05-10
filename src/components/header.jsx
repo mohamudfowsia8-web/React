@@ -2,7 +2,7 @@ import React from 'react'
 
 const header = () => {
   return (
-    <div style={{backgroundColor: "blue", color: "white", padding: 20 }}>
+    <div style={{backgroundColor: "blue", color: "white", padding: 15, }}>
        <h1> This is my first React tutorial</h1>
         </div>
   )
